@@ -36,6 +36,7 @@ build/
 .npm/
 .yarn/
 .pnp.*
+*.tsbuildinfo
 
 # Env
 .env
